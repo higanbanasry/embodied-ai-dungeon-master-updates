@@ -4,7 +4,7 @@
 
 ## 中文
 
-本规则自 2026-11-17 起用于周度归档。原工程仓库是**私有事实源和完整归档**；本仓库是**独立公开展示层**。本仓库从 W13–W15 三周起步，不继承私有仓库的提交历史。
+本规则自 2026-11-17 起用于周度归档。原工程仓库是**私有事实源和完整归档**；本仓库是**独立公开展示层**。本仓库从 W13–W15 起步，并在 2026-12-06 增加 W16 与进行中的 W17，不继承私有仓库的提交历史。
 
 ## 每次进展更新的顺序
 
@@ -14,9 +14,9 @@
 4. 分别提交并核对两个远端的实际提交号与页面。未核实远端前只记“本地已准备”，不能声称两个仓库都已同步。私有仓库的证据索引继续以其自身提交号为准；本仓库不复制完整私有索引或私有 Git 历史。
 5. 对外只链接本仓库；私有工程仓库保持 private。本流程由归档主责在用户要求更新时执行，既有只读检查任务不获得 Git 写入权限，也不自动启动跨任务派发或定时上传。
 
-## 当前三周与以后更新
+## 当前周次与以后更新
 
-首次公开内容只有 W13、W14 和进行中的 W15。后续每次获准发布都要同步私有完整归档与本仓库的脱敏展示，但**Git 提交历史会累计**：普通删除旧周次文件不能让历史不可见。因此本仓库不承诺永久滚动隐藏到“仅最近三周”。若以后仍须严格只对外展示滚动三周，需要在下一次发布前另行确定新的、无旧历史的公开载体；不得靠强推、改写历史或删除旧提交假装已撤回传播过的内容。
+首次公开内容为 W13–W15；2026-12-06 按用户要求增加 W16 和进行中的 W17。后续每次获准发布都要同步私有完整归档与本仓库的脱敏展示，但 **Git 提交历史会累计**：普通删除旧周次文件不能让历史不可见。因此本仓库不承诺永久滚动隐藏到某个固定周数。若以后须严格只展示若干滚动周次，需要在下一次发布前另行确定新的、无旧历史的公开载体；不得靠强推、改写历史或删除旧提交假装已撤回传播过的内容。
 
 ## 证据与复现边界
 
@@ -26,7 +26,7 @@
 
 ## English
 
-Since 2026-11-17, the original engineering repository has been the **private source of record and complete archive**; this separate repository is a **selected public display**. It launched with W13, W14, and an explicitly in-progress W15, without importing private Git history.
+Since 2026-11-17, the original engineering repository has been the **private source of record and complete archive**; this separate repository is a **selected public display**. It launched with W13–W15 and was updated on 2026-12-06 with W16 and in-progress W17, without importing private Git history.
 
 For each user-requested update:
 
@@ -36,6 +36,6 @@ For each user-requested update:
 4. Commit and read back each remote's actual SHA and pages. Until both are verified, report **partial sync**, not dual-repository completion. The private primary evidence index continues to use private commit identities; this public repository does not copy its full index or history.
 5. Only the designated archive owner performs publication when the user asks. The existing read-only checker gains no Git write rights; no automatic cross-task dispatch or scheduled upload is created.
 
-The initial contents cover three weeks, but ordinary Git history accumulates. Deleting an older week's current files **does not erase old public commits**; this repository cannot promise a permanently rolling three-week-only window. If that strict requirement returns, choose a new history-free public vehicle before the next release rather than rewriting history or pretending previously published content is withdrawn.
+The current contents cover five selected weeks, but ordinary Git history accumulates. Deleting an older week's current files **does not erase old public commits**; this repository cannot promise a permanently rolling fixed-size window. If such a strict requirement returns, choose a new history-free public vehicle before the next release rather than rewriting history or pretending previously published content is withdrawn.
 
-`LIVE` machine evidence needs same-task target-device response plus task/epoch, calibration, layout, and stop-feedback binding. The W15 single-card DRAW is user-confirmed real on-site progress, while independent post-action machine evidence remains pending. This repository is a progress display, not a complete product installer, motion authorization, or physical Referee acceptance.
+`LIVE` machine evidence needs same-task target-device response plus task/epoch, calibration, layout, and stop-feedback binding. W16 closes supplemental evidence for one DRAW while retaining the raw Native-reader `UNKNOWN`; W17 records two operator-accepted fixed-slot DRAWs while overall gates remain blocked. This repository is a progress display, not a complete product installer, motion authorization, or physical Referee acceptance.

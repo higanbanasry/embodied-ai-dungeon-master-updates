@@ -2,7 +2,7 @@
 
 [中文](#中文) · [English](#english)
 
-状态日期 / Status date: `2026-11-17`。本页是公开进展导航，不是新的工程授权、固定日期承诺或实体安全放行。
+状态日期 / Status date: `2026-12-06`。本页是公开进展导航，不是新的工程授权、固定日期承诺或实体安全放行。
 
 ## 中文
 
@@ -14,16 +14,19 @@
 | 数字界面 | W13 Headless HTML 有阶段捕获；W14 R12 私有工程的 Unity 全局 PlayMode 有同版收据 | 相机、语音或机器人实机链已通过 |
 | 双机/原生接口 | W14 有只读序列和 HostPort/result_reader 候选合同；W15 动作前 Permit 路径对账有收据 | 原生结果生产链、现场标定和动作后验证已齐备 |
 | 现场实体动作 | W15 用户确认实体单张 DRAW 已在现场完成 | 同一动作的完整独立机器回执、连续三卡或实体整局已验收 |
+| 实体 DRAW 补充闭合 | W16 有单张 DRAW 的动作日志、取放高度、后验与独立 reader 文件记录 | 原始 reader 的 UNKNOWN 保留；PLAY/DISCARD 和完整实体整局仍未通过 |
+| 顶部可见身份 | W17 CARDS_01/02 各有 12/12 预期 Tag 通过标签几何检查 | 可见 Tag 不等于毫米标定、合法游戏事件或物理可达性 |
+| 多模态与实体 | W17 有本地 ASR、软件游戏接受和 TTS 闭环，以及两次操作员接受的固定槽位 DRAW | 软件意图未与同一物理 task 绑定；两次 DRAW 不是完整多卡流程 |
 
-### 下一步验收方向
+### 当前下一步
 
-1. **单张 DRAW 证据收口：**核对同一 task/epoch、目标设备响应、标定/布局、动作后原生结果、RGB-D 后验和停止反馈。缺任一关键绑定时如实保留 `UNKNOWN`，不把动作前 Permit 包当成动作完成回执。
-2. **当前现场输入：**取得同版、实测的 calibration、site profile、layout 与 waypoint；历史坐标和软件候选不能直接作为新现场真值。
-3. **连续桌游流程：**在单张动作闭环证实后，分开验证出牌、弃牌、连续三卡、数字/物理状态一致以及 Referee 提交；每一步有独立可核证据。
-4. **游戏质量与公开可复现性：**规则草案仍需纸面试玩、平衡和边界测试；只有通过公开范围审查的代码/资产才能加入展示仓库。当前报告不是完整可复现产品。
-5. **持续双仓更新：**每次用户要求归档时，先核私有事实源与主索引，再发布中英一致的脱敏展示并读回两个远端。W15 周末前仍标“进行中”；不得提前补写验收结果。
+1. **实体 PLAY/DISCARD：**在 W17 当前固定槽位和顶部视觉版本上，取得动作回执、动作后观察与操作员确认；不能把 DRAW 的结果外推。
+2. **七区 Referee 接入：**把真实牌区、槽位和 Tag 身份接入规则适配器；仅拥有 Tag 识别结果不足以更新权威状态。
+3. **多模态→同一物理 task：**验证一次真实语音/游戏意图如何与同一 task 的物理结果相互引用；不让 LLM 直接派发设备动作。
+4. **连续三卡与完整演示：**在三类动作和连续业务流程分别有证据后，才检查完整实体 Demo。当前门表为 `full_demo_ready=false`。
+5. **双仓维护：**后续按用户要求继续同时更新私有归档和本展示仓库；W17 在周结束前仍为进行中，后续新证据不能回填为当前结果。
 
-优先看 [W15 进行中记录](reports/W15_2026-11-16_2026-11-22.md) 与 [证据](evidence/weekly/W15_2026-11-16/README.md)；W14 的结论是此前时间截面，不能因 W15 新进展而回写成“当时已完成”。
+优先看 [W17 进行中记录](reports/W17_2026-11-30_2026-12-06.md) 与 [证据](evidence/weekly/W17_2026-11-30/README.md)，再读 [W16 单张 DRAW 闭合](reports/W16_2026-11-23_2026-11-29.md)。W13–W16 是各周时间截面，不能把更晚结果回写成当时已完成。
 
 ## English
 
@@ -37,13 +40,16 @@ This page is a public navigation aid, not a new engineering authorization, fixed
 | Digital interface | W13 captured Headless HTML stages; W14 has same-version global Unity PlayMode receipts from the private R12 product | Camera, speech, or physical robot flow passed |
 | Dual-host/native interface | W14 has a read-only sequence and candidate HostPort/result_reader contracts; W15 has a pre-action Permit-path reconciliation receipt | Native result production, measured site calibration, or post-action verification is complete |
 | Physical action | In W15, the user confirmed that a physical single-card DRAW was completed on site | The same action has a full independent machine receipt, or continuous three-card/full-game acceptance |
+| Supplemental DRAW closeout | W16 records an action log, contact heights, posterior observations, and an independent result_reader file for one DRAW | The raw reader `UNKNOWN` remains; PLAY/DISCARD and a full physical game remain unproven |
+| Visible tag identity | W17 CARDS_01/02 each detected all 12 expected tags under tag/layout review | Tag visibility is not millimetre calibration, a legal game event, or physical reachability |
+| Multimodal and physical | W17 records a local ASR/software game/TTS loop and two operator-accepted fixed-slot DRAWs | Software intent is not bound to the same physical task; two DRAWs are not a complete multi-card flow |
 
-### Next acceptance directions
+### Current next steps
 
-1. **Close the single-DRAW evidence gap:** Match the same task/epoch, target-device response, calibration/layout, post-action native result, RGB-D observation, and stop feedback. If key bindings are missing, keep the result `UNKNOWN`; a pre-action Permit package is not a completion receipt.
-2. **Obtain current measured site inputs:** Bind same-version calibration, site profile, layout, and waypoints. Historical coordinates or software candidates are not new on-site measurements.
-3. **Validate a continuous tabletop flow:** After the single-action loop is evidenced, separately test play, discard, consecutive cards, digital/physical state consistency, and Referee submission. Each requires its own auditable evidence.
-4. **Improve game quality and public reproducibility:** The rule draft still needs paper playtests, balance review, and edge-case tests. Only source/assets that pass publication review may be added here. Current reports are not a complete reproducible product.
-5. **Maintain dual-repository updates:** On each user-requested archive update, verify the private source and primary index first, then publish consistent Chinese/English redacted pages and read back both remotes. W15 remains “in progress” until its week closes; acceptance must not be backdated.
+1. **Physical PLAY/DISCARD:** Use the current W17 fixed-slot and top-vision version to obtain action receipts, post-action observations, and operator confirmation. Do not extrapolate a DRAW result.
+2. **Seven-zone Referee binding:** Map real zones, slots, and tag identities into the rules adapter. Tag observations alone must not change authoritative state.
+3. **Multimodal-to-physical task:** Verify how one real speech/game intent references the same physical task outcome. Do not grant the language model direct device authority.
+4. **Continuous three cards and full demo:** Only assess a complete physical demo after separate PLAY/DISCARD and continuous-flow evidence. The current gate is `full_demo_ready=false`.
+5. **Dual-repository maintenance:** On user-requested updates, continue synchronizing the private archive and this public showcase. W17 remains in progress until its week closes; later findings must not be backdated into older reports.
 
-See the [W15 in-progress report](reports/W15_2026-11-16_2026-11-22.en.md) and [evidence summary](evidence/weekly/W15_2026-11-16/README.en.md). W14 is an earlier historical snapshot and must not be rewritten as if W15's progress had already happened.
+See the [W17 in-progress report](reports/W17_2026-11-30_2026-12-06.en.md) and [evidence summary](evidence/weekly/W17_2026-11-30/README.en.md), followed by [W16 single-DRAW closeout](reports/W16_2026-11-23_2026-11-29.en.md). W13–W16 are snapshots at their own dates and must not be rewritten as if later results happened earlier.

@@ -4,7 +4,7 @@
 
 ## 中文
 
-日期：`2026-11-17`。下表只核对 W13、W14 和 W15 进行中记录中**六个与私有归档字节一致的中文来源副本**，不是公开仓库全部文件清单。英文伴随页以及中英双语项目介绍、规则草案和后续计划是公开展示层新编写内容，不与私有原件作字节相等声明。公开仓库没有导入私有 Git 历史或完整主证据索引。
+日期：`2026-12-06`。下表核对 W13–W17 中**十个与私有归档字节一致的中文来源副本**，不是公开仓库全部文件清单。英文伴随页以及中英双语项目介绍、规则草案和后续计划是公开展示层新编写内容，不与私有原件作字节相等声明。公开仓库没有导入私有 Git 历史或完整主证据索引。
 
 | 文件 | SHA-256 |
 |---|---|
@@ -14,13 +14,17 @@
 | `evidence/weekly/W13_2026-11-02/README.md` | `3e53ca857e2a6fda3933c79207c99e1fc187e8a865b8693485e11c0baf60e2b6` |
 | `evidence/weekly/W14_2026-11-09/README.md` | `dc765b9ed3a77ca438e7e2d35a410b852d22fd33e021eede7a0e21e5527191b7` |
 | `evidence/weekly/W15_2026-11-16/README.md` | `056b0b71a8b7354e7f01b66837b1837fb3259f5d1d7ae5efb6badcf3fb1e48dc` |
+| `reports/W16_2026-11-23_2026-11-29.md` | `fd24fff5ec8d75e0babbb30c792fb60dc268e49780271e8606a9018368020c29` |
+| `reports/W17_2026-11-30_2026-12-06.md` | `e40833a7762c611b6af0c00e53b5f5b0e4d1bba8034112f20b1aa9c0eaef7fa4` |
+| `evidence/weekly/W16_2026-11-23/README.md` | `8e8895ef0de42a371900c489108a475b216e2ea0f5b72c6181e97fb0023ce79c` |
+| `evidence/weekly/W17_2026-11-30/README.md` | `8a2eb139e61d21018ffd7f61cf8cf618b4c34f8868b7301b605926cdb29a2fa1` |
 
-校验值只证明这些公开副本与本次选定来源的字节一致；它不证明私有原始工程的全部结果已经公开复现，也不把用户确认升级为独立机器验收。
+校验值只证明这些公开副本与本次选定来源的字节一致；它不证明私有原始工程的全部结果已经公开复现，也不把用户确认升级为独立机器验收。英文页中的“私有来源 Git blob 身份”是核对对象身份，不是原始文件的 SHA-256。
 
-英文伴随页：`reports/W13_2026-11-02_2026-11-08.en.md`、`reports/W14_2026-11-09_2026-11-15.en.md`、`reports/W15_2026-11-16_2026-11-22.en.md`，以及各周 `evidence/weekly/W##_.../README.en.md`。新增双语导览：[项目介绍](ABOUT.md)、[桌游规则](GAME_RULES.md)、[进展与后续](ROADMAP.md)。
+英文伴随页：`reports/W13_2026-11-02_2026-11-08.en.md` 至 `reports/W17_2026-11-30_2026-12-06.en.md`，以及各周 `evidence/weekly/W##_.../README.en.md`。双语导览：[项目介绍](ABOUT.md)、[桌游规则](GAME_RULES.md)、[进展与后续](ROADMAP.md)。
 
 ## English
 
-Date: `2026-11-17`. The table above verifies only the **six Chinese source copies** for W13, W14, and in-progress W15 that are byte-identical to selected, merged private-archive files. It is **not** a complete inventory of every public file. English companion reports and evidence summaries, plus bilingual [About](ABOUT.md), [Game rules](GAME_RULES.md), and [Progress and next steps](ROADMAP.md), are newly authored presentation content; they are not claimed to be byte-identical to private originals. No private Git history or full primary evidence index was imported.
+Date: `2026-12-06`. The table above verifies **ten selected Chinese source copies** across W13–W17 that are byte-identical to reviewed, merged private-archive files. It is **not** a complete inventory of public files. English companion reports and evidence summaries, plus bilingual [About](ABOUT.md), [Game rules](GAME_RULES.md), and [Progress and next steps](ROADMAP.md), are newly authored presentation content. No private Git history or full primary evidence index was imported.
 
-Those hashes establish byte identity for the selected Chinese copies only. They do not independently reproduce the private engineering results or turn a user-confirmed physical action into independently accepted machine evidence. The public English counterparts are the `.en.md` files alongside each report and evidence README; their facts and limitations must remain aligned with the Chinese originals on future updates.
+Those hashes establish byte identity for the selected Chinese copies only. They do not independently reproduce the private engineering results or turn a user-confirmed physical action into independently accepted machine evidence. W16 keeps the raw Native-reader `UNKNOWN` distinct from its composite DRAW closeout; W17 keeps `full_demo_ready=false` after two physical DRAWs. Public English counterparts are `.en.md` files alongside each report and evidence README; their facts and limitations must stay aligned on future updates.
