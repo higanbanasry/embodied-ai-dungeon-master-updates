@@ -19,13 +19,20 @@
 | [W15](reports/W15_2026-11-16_2026-11-22.md) | 2026-11-16—11-22 | 单张实体 DRAW 的 11 月 17 日阶段记录；[证据](evidence/weekly/W15_2026-11-16/README.md) | 历史阶段摘要 |
 | [W16](reports/W16_2026-11-23_2026-11-29.md) | 2026-11-23—11-29 | 单张 DRAW 的动作后补充闭合与下一轮输入；[证据](evidence/weekly/W16_2026-11-23/README.md) | **完成周；完整实体流程未验收** |
 | [W17](reports/W17_2026-11-30_2026-12-06.md) | 2026-11-30—12-06 | 两组真实 Tag 帧、两次实体 DRAW、本地语音/软件闭环；[证据](evidence/weekly/W17_2026-11-30/README.md) | **进行中，更新至 12 月 6 日；`full_demo_ready=false`** |
+| [W18](reports/W18_2026-12-07_2026-12-14.md) | 2026-12-07—12-14 | 数字双场景、P1 `A3→A2` 自动取放；[证据](evidence/weekly/W18_2026-12-07/README.md) · [演示视频](media/demo-W18-2026-12-14/P1_A3_TO_A2_DEMO_20261214_NO_AUDIO.mp4) | **进行中，更新至 12 月 14 日；单段取放，完整游戏未验收** |
 
 W16 保留单张 DRAW 的原始 Native-reader `UNKNOWN`，并把现场确认与复核形成的综合完成状态单独记录。W17 已有两组真实顶部 AprilTag 帧和两次操作员接受的固定槽位 DRAW，但 PLAY、DISCARD、完整连续三卡、七区 Referee 接入和“语音/游戏意图→同一实体 task”仍未通过。两次 DRAW 或软件 Pass 不能被加起来当作完整游戏。
+
+W18 的数字双场景与 P1 `A3→A2` 取放是**两类独立证据**。下面是一段 28.9 秒的现场演示，展示机械臂从 `A3` 取牌并放到 `A2`。视频只证明这一段取放，不证明完整三卡、实体 PLAY/DISCARD、全部牌区可达或完整游戏。
+
+[观看无音轨演示视频](media/demo-W18-2026-12-14/P1_A3_TO_A2_DEMO_20261214_NO_AUDIO.mp4)
+
+[![P1 A3→A2 现场取放封面](media/demo-W18-2026-12-14/P1_A3_TO_A2_DEMO_20261214_COVER.jpg)](media/demo-W18-2026-12-14/P1_A3_TO_A2_DEMO_20261214_NO_AUDIO.mp4)
 
 ## 如何阅读这些材料
 
 1. 先读对应周报，了解本周做了什么、留下什么阻塞。
-2. 再读同周证据摘要，按 E065–E093 的编号核对来源身份、原始不确定项和结论边界。
+2. 再读同周证据摘要，按 E065–E100 的编号核对来源身份、原始不确定项和结论边界。
 3. [发布清单](PUBLICATION_MANIFEST.md)记录与私有归档字节一致的中文来源副本。原始照片、源码和设备记录不在公开仓库中，因此这里不能复跑私有工程或独立验收实体动作。
 
 本仓库不发布私人照片与音频、设备日志、凭据、现场配置、完整产品 ZIP、未审阅源码或本机绝对路径。证据状态坚持区分 `SYNTHETIC_OFFLINE`、`STATIC`、`NOT_RUN_BLOCKED` 和 `UNKNOWN`；只有满足现场设备及任务绑定的回执才能升级为独立 `LIVE` 机器证据。
@@ -43,9 +50,16 @@ Start with [About the project](ABOUT.md), [Game rules](GAME_RULES.md), and [Prog
 | W15 | 2026-11-16—11-22 | [Report](reports/W15_2026-11-16_2026-11-22.en.md) · [Evidence](evidence/weekly/W15_2026-11-16/README.en.md) | Historical progress snapshot |
 | W16 | 2026-11-23—11-29 | [Report](reports/W16_2026-11-23_2026-11-29.en.md) · [Evidence](evidence/weekly/W16_2026-11-23/README.en.md) | Complete week; full physical flow not accepted |
 | W17 | 2026-11-30—12-06 | [Report](reports/W17_2026-11-30_2026-12-06.en.md) · [Evidence](evidence/weekly/W17_2026-11-30/README.en.md) | In progress; updated 12-06; `full_demo_ready=false` |
+| W18 | 2026-12-07—12-14 | [Report](reports/W18_2026-12-07_2026-12-14.en.md) · [Evidence](evidence/weekly/W18_2026-12-07/README.en.md) · [Demo](media/demo-W18-2026-12-14/P1_A3_TO_A2_DEMO_20261214_NO_AUDIO.mp4) | In progress; one bounded P1 transfer, full game not accepted |
 
 W16 closes the supplemental evidence for one DRAW while retaining the raw Native-reader `UNKNOWN` separately from the composite completion. W17 reports two real top-camera tag frames and two operator-accepted fixed-slot DRAWs. It does not establish physical PLAY/DISCARD, a complete three-card sequence, seven-zone Referee integration, or binding one multimodal game intent to the same physical task. Software tests and isolated pick/place events do not add up to a full game.
 
+W18 records a digital two-scene closeout separately from one physical P1 `A3→A2` transfer. The 28.9-second no-audio video below shows that one pick/place event. It is not a complete three-card or three-player physical game, and it does not prove all slot reachability, physical PLAY/DISCARD, or a linked Referee commit.
+
+[Watch the no-audio demonstration](media/demo-W18-2026-12-14/P1_A3_TO_A2_DEMO_20261214_NO_AUDIO.mp4)
+
+[![SC01 P1 A3→A2 transfer cover](media/demo-W18-2026-12-14/P1_A3_TO_A2_DEMO_20261214_COVER.jpg)](media/demo-W18-2026-12-14/P1_A3_TO_A2_DEMO_20261214_NO_AUDIO.mp4)
+
 The original engineering archive remains private because its early history includes local absolute paths and other material unsuitable for wholesale publication. This repository has independent history and did not import those commits. See the [publishing policy](PUBLISHING_POLICY.md). Ordinary Git history accumulates, so the launch scope of three weeks is **not** a promise of a permanently rolling visibility window.
 
-Read a report, then its evidence summary (IDs E065–E093), and finally the [publication manifest](PUBLICATION_MANIFEST.md). Selected Chinese report/evidence files are byte-identical to reviewed private-archive copies; English companions are reviewed translations. Private original evidence is absent, so this repository cannot reproduce private engineering or independently accept physical actions. Private media, device logs, credentials, site configurations, complete product ZIPs, and local absolute paths are excluded.
+Read a report, then its evidence summary (IDs E065–E100), and finally the [publication manifest](PUBLICATION_MANIFEST.md). Selected Chinese report/evidence files are byte-identical to reviewed private-archive copies; English companions are reviewed translations. The W18 video is a silent public derivative of a private original, not a complete demonstration package. Private original evidence is absent, so this repository cannot reproduce private engineering or independently accept full physical-game behavior. Private source audio, device logs, credentials, site configurations, complete product ZIPs, and local absolute paths are excluded.

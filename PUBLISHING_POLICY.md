@@ -4,7 +4,7 @@
 
 ## 中文
 
-本规则自 2026-11-17 起用于周度归档。原工程仓库是**私有事实源和完整归档**；本仓库是**独立公开展示层**。本仓库从 W13–W15 起步，并在 2026-12-06 增加 W16 与进行中的 W17，不继承私有仓库的提交历史。
+本规则自 2026-11-17 起用于周度归档。原工程仓库是**私有事实源和完整归档**；本仓库是**独立公开展示层**。本仓库从 W13–W15 起步，并在后续增加 W16–W18，不继承私有仓库的提交历史。
 
 ## 每次进展更新的顺序
 
@@ -16,7 +16,7 @@
 
 ## 当前周次与以后更新
 
-首次公开内容为 W13–W15；2026-12-06 按用户要求增加 W16 和进行中的 W17。后续每次获准发布都要同步私有完整归档与本仓库的脱敏展示，但 **Git 提交历史会累计**：普通删除旧周次文件不能让历史不可见。因此本仓库不承诺永久滚动隐藏到某个固定周数。若以后须严格只展示若干滚动周次，需要在下一次发布前另行确定新的、无旧历史的公开载体；不得靠强推、改写历史或删除旧提交假装已撤回传播过的内容。
+首次公开内容为 W13–W15；之后增加 W16、W17 与进行中的 W18，后者包含一段经隐私检查、去音轨的现场演示。后续每次获准发布都要同步私有完整归档与本仓库的脱敏展示，但 **Git 提交历史会累计**：普通删除旧周次文件不能让历史不可见。因此本仓库不承诺永久滚动隐藏到某个固定周数。若以后须严格只展示若干滚动周次，需要在下一次发布前另行确定新的、无旧历史的公开载体；不得靠强推、改写历史或删除旧提交假装已撤回传播过的内容。
 
 ## 证据与复现边界
 
@@ -26,7 +26,7 @@
 
 ## English
 
-Since 2026-11-17, the original engineering repository has been the **private source of record and complete archive**; this separate repository is a **selected public display**. It launched with W13–W15 and was updated on 2026-12-06 with W16 and in-progress W17, without importing private Git history.
+Since 2026-11-17, the original engineering repository has been the **private source of record and complete archive**; this separate repository is a **selected public display**. It launched with W13–W15 and later added W16, W17, and in-progress W18, without importing private Git history. W18 contains a reviewed silent derivative of one physical P1 transfer.
 
 For each user-requested update:
 
@@ -38,4 +38,4 @@ For each user-requested update:
 
 The current contents cover five selected weeks, but ordinary Git history accumulates. Deleting an older week's current files **does not erase old public commits**; this repository cannot promise a permanently rolling fixed-size window. If such a strict requirement returns, choose a new history-free public vehicle before the next release rather than rewriting history or pretending previously published content is withdrawn.
 
-`LIVE` machine evidence needs same-task target-device response plus task/epoch, calibration, layout, and stop-feedback binding. W16 closes supplemental evidence for one DRAW while retaining the raw Native-reader `UNKNOWN`; W17 records two operator-accepted fixed-slot DRAWs while overall gates remain blocked. This repository is a progress display, not a complete product installer, motion authorization, or physical Referee acceptance.
+`LIVE` machine evidence needs same-task target-device response plus task/epoch, calibration, layout, and stop-feedback binding. W16 closes supplemental evidence for one DRAW while retaining the raw Native-reader `UNKNOWN`; W17 records two operator-accepted fixed-slot DRAWs while overall gates remain blocked; W18 records digital two-scene completion separately from a single physical P1 transfer. This repository is a progress display, not a complete product installer, motion authorization, or physical Referee acceptance.

@@ -1,0 +1,40 @@
+{
+  "schema": "tt-v47-public-demo-receipt.v1",
+  "status": "PUBLIC_DEMO_MEDIA_READY",
+  "event": "SC01 P1 A3 to A2 automated fixed-slot transfer",
+  "source_original": {
+    "sha256": "b0e200e06d4da60a7317bd5c6c653b7d7a608a87fa5d084c56b20dca81acde04",
+    "bytes": 2267402,
+    "duration_seconds": 28.9,
+    "width": 1280,
+    "height": 720,
+    "fps": 30,
+    "frame_count": 867,
+    "has_audio": true,
+    "publication_scope": "PRIVATE_ORIGINAL_ONLY"
+  },
+  "public_derivative": {
+    "file": "P1_A3_TO_A2_DEMO_20261214_NO_AUDIO.mp4",
+    "sha256": "24688f955183548d8b920ac77d57859c10463a3e50b0a900abd90b4a3d2c6201",
+    "bytes": 4225604,
+    "codec": "h264",
+    "audio_removed": true,
+    "duration_seconds": 28.9,
+    "width": 1280,
+    "height": 720,
+    "fps": 30,
+    "frame_count": 867,
+    "cover": "P1_A3_TO_A2_DEMO_20261214_COVER.jpg",
+    "cover_sha256": "0c54c5b73391465291049d1da2159d67c27c83af89cecf4865637e99f84a0a23"
+  },
+  "evidence_scope": [
+    "ONE_PHYSICAL_SC01_P1_FIXED_SLOT_TRANSFER",
+    "SOURCE_TAG_283_A3_DESTINATION_A2",
+    "VISIBLE_TABLE_ROBOT_AND_PRINTED_PIECES",
+    "NOT_FULL_GAME_ACCEPTANCE",
+    "NOT_MULTIMODAL_TASK_BINDING",
+    "NOT_ALL_SLOT_REACHABILITY_PROOF"
+  ],
+  "validation": "The original is intact in the private layer. The public derivative has a video stream only, 867 frames at 30fps, and 28.9s duration. Visual cover was inspected; no face or personal record is displayed.",
+  "limitations": "This is a short demonstration, not a full three-player game, physical PLAY/DISCARD, seven-zone Referee atomic acceptance, or production GM acceptance. Original source audio and device logs are not published. The original video file itself was already excluded from Git by the private repository's *.mp4 ignore rule; its receipt and SHA-256 are tracked."
+}
