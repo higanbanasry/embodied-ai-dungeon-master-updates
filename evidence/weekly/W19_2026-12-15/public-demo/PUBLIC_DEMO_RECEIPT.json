@@ -1,0 +1,60 @@
+{
+  "schema": "tt-v47-public-demo-receipt.v2",
+  "status": "PUBLIC_DEMO_MEDIA_READY",
+  "event": "Prepared physical P1/P2 stage demonstration (two source segments)",
+  "source_original": {
+    "combined_file": "DEMO_FULL_01_02.mp4",
+    "combined_sha256": "b33ce51cc14c6839d2c8ccdfbab31a7fa11a51a193c11e9b78686e3b9eb72ea3",
+    "combined_bytes": 5476370,
+    "combined_duration_seconds": 88.2,
+    "combined_video_frames": 2646,
+    "combined_audio_frames": 4125,
+    "combined_has_audio": true,
+    "publication_scope": "PRIVATE_ORIGINAL_ONLY"
+  },
+  "source_segments": [
+    {
+      "file": "01.mp4",
+      "sha256": "72dcfb7cda97921ccadef566cc2f743822ec8a56c51a5ecc7831be4e7895e102",
+      "duration_seconds": 48.4,
+      "width": 1280,
+      "height": 720,
+      "fps": 30
+    },
+    {
+      "file": "02.mp4",
+      "sha256": "8568265c86e2b69284422e6b948d763fb6b1360f0a2ef5b4f332b7dcdd50c6bc",
+      "duration_seconds": 39.8,
+      "width": 1280,
+      "height": 720,
+      "fps": 30
+    }
+  ],
+  "public_derivative": {
+    "file": "DEMO_FULL_01_02_NO_AUDIO.mp4",
+    "sha256": "4174ba739af45e9a33d6085ea2e467d81b4453593fb1d694bb0b7c2a7b0afeb7",
+    "bytes": 13774027,
+    "codec": "h264",
+    "audio_removed": true,
+    "duration_seconds": 88.2,
+    "width": 1280,
+    "height": 720,
+    "fps": 30,
+    "frame_count": 2646,
+    "reencoded_for_compatibility": true,
+    "source_order": "01 then 02",
+    "cover": "DEMO_FULL_01_02_COVER.jpg",
+    "cover_sha256": "d47c0b529de8ab63c4ec9ab15556785b4aa5e6092e1d247e365c7c8e8df5ce94"
+  },
+  "evidence_scope": [
+    "TWO_PREPARED_PHYSICAL_STAGE_SEGMENTS_CONCATENATED",
+    "P1_HAND_CARD_S9_TO_S24",
+    "P2_UNIT_TOKEN_A4_TO_B4",
+    "VISIBLE_TABLE_ROBOT_AND_PRINTED_PIECES",
+    "NOT_SINGLE_UNINTERRUPTED_COMPLETE_GAME_RUN",
+    "NOT_LIVE_ASR_OR_LIVE_LLM_INFERENCE_PROOF",
+    "NOT_COMPLETE_TWO_SCENE_THREE_PLAYER_PHYSICAL_ACCEPTANCE"
+  ],
+  "validation": "The public video was inspected for visible identity/privacy and decoded cleanly as 2646 frames at 30 fps for 88.2 seconds with no audio stream. The original combined HEVC stream-copy file was retained in the private repository. The public H.264 derivative was rebuilt from the original 01 and 02 segments to provide reliable seeking and broad playback compatibility.",
+  "limitations": "This is a compiled two-segment demonstration. The prepared-stage receipts show P1 and P2 actions completed in separate runs and preserve the original immediate post-check failures plus subsequent D435/top-camera recaptures. It is not a complete two-scene physical game, unedited single-run proof, real-time ASR/LLM latency benchmark, or motion authorization."
+}

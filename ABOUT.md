@@ -12,7 +12,7 @@
 | Agent | 只读取允许公开的玩家视图，提出行动候选 | 不能读取对手隐藏牌，也不能直接改写裁判状态 |
 | Perception | 从相机/标签等输入形成带来源的观察候选 | 识别框不自动等于卡牌身份、毫米坐标或抓取成功 |
 | Unity | 显示同版软件事件、界面和阶段反馈 | PlayMode 软件结果不等于物理执行 |
-| Robot / Ubuntu | 在受控现场范围内操作，并返回动作及停止反馈 | W16 有单张 DRAW 的补充闭合；W17 有两段 DRAW；W18 有一段 P1 自动取放演示；完整实体游戏仍未验收 |
+| Robot / Ubuntu | 在受控现场范围内操作，并返回动作及停止反馈 | W16–W18 有单张 DRAW/固定槽位取放记录；W19 有 P1/P2/P3 有界实体卡牌回合和预录 P1/P2 阶段；完整两幕实体长局仍未验收 |
 
 公开信息按证据等级阅读：`SYNTHETIC_OFFLINE` 是合成/离线，`STATIC` 是静态来源或合同，`NOT_RUN_BLOCKED` 是未运行且有阻塞，`UNKNOWN` 是尚不能判断。真实动作需要目标设备、task/epoch、标定、布局和停止反馈等同一任务绑定；用户现场确认会如实标明，但不冒充独立机器验收。
 
@@ -30,7 +30,7 @@
 | Agent | Propose actions from an allowed public player view | Cannot inspect opponents' hidden cards or directly edit Referee state |
 | Perception | Produce provenance-bound observation candidates from cameras/tags | A detection box alone is not card identity, millimetre pose, or a successful pick |
 | Unity | Display same-version software events and phase feedback | PlayMode software evidence is not physical execution evidence |
-| Robot / Ubuntu | Act within a bounded on-site scope and return action/stop feedback | W16 has one DRAW closeout; W17 has two DRAWs; W18 shows one automated P1 transfer; a complete physical game remains unaccepted |
+| Robot / Ubuntu | Act within a bounded on-site scope and return action/stop feedback | W16–W18 record single DRAW/fixed-slot transfers; W19 adds a bounded P1/P2/P3 physical card round and prepared P1/P2 stages; full two-scene physical long play remains unaccepted |
 
 Read evidence by scope: `SYNTHETIC_OFFLINE` means synthetic/offline, `STATIC` means static source or contract, `NOT_RUN_BLOCKED` means not run because a prerequisite is missing, and `UNKNOWN` means unresolved. A live machine claim needs same-task target-device response, task/epoch, calibration, layout, and stop-feedback binding. A user's on-site confirmation is recorded honestly but is not relabelled as independent machine acceptance.
 

@@ -4,7 +4,7 @@
 
 ## 中文
 
-本规则自 2026-11-17 起用于周度归档。原工程仓库是**私有事实源和完整归档**；本仓库是**独立公开展示层**。本仓库从 W13–W15 起步，并在后续增加 W16–W18，不继承私有仓库的提交历史。
+本规则自 2026-11-17 起用于周度归档。原工程仓库是**私有事实源和完整归档**；本仓库是**独立公开展示层**。本仓库从 W13–W15 起步，并在后续持续增加 W16–W19，不继承私有仓库的提交历史。
 
 ## 每次进展更新的顺序
 
@@ -16,7 +16,7 @@
 
 ## 当前周次与以后更新
 
-首次公开内容为 W13–W15；之后增加 W16、W17 与进行中的 W18，后者包含一段经隐私检查、去音轨的现场演示。后续每次获准发布都要同步私有完整归档与本仓库的脱敏展示，但 **Git 提交历史会累计**：普通删除旧周次文件不能让历史不可见。因此本仓库不承诺永久滚动隐藏到某个固定周数。若以后须严格只展示若干滚动周次，需要在下一次发布前另行确定新的、无旧历史的公开载体；不得靠强推、改写历史或删除旧提交假装已撤回传播过的内容。
+首次公开内容为 W13–W15；之后持续增加 W16–W19。W18 与 W19 各包含经隐私检查、去音轨的现场演示派生件。后续每次获准发布都要同步私有完整归档与本仓库的脱敏展示，但 **Git 提交历史会累计**：普通删除旧周次文件不能让历史不可见。因此本仓库不承诺永久滚动隐藏到某个固定周数。若以后须严格只展示若干滚动周次，需要在下一次发布前另行确定新的、无旧历史的公开载体；不得靠强推、改写历史或删除旧提交假装已撤回传播过的内容。
 
 ## 证据与复现边界
 
@@ -26,7 +26,7 @@
 
 ## English
 
-Since 2026-11-17, the original engineering repository has been the **private source of record and complete archive**; this separate repository is a **selected public display**. It launched with W13–W15 and later added W16, W17, and in-progress W18, without importing private Git history. W18 contains a reviewed silent derivative of one physical P1 transfer.
+Since 2026-11-17, the original engineering repository has been the **private source of record and complete archive**; this separate repository is a **selected public display**. It launched with W13–W15 and later added W16–W19 without importing private Git history. W18 and W19 each contain a reviewed silent physical-demo derivative.
 
 For each user-requested update:
 
@@ -36,6 +36,6 @@ For each user-requested update:
 4. Commit and read back each remote's actual SHA and pages. Until both are verified, report **partial sync**, not dual-repository completion. The private primary evidence index continues to use private commit identities; this public repository does not copy its full index or history.
 5. Only the designated archive owner performs publication when the user asks. The existing read-only checker gains no Git write rights; no automatic cross-task dispatch or scheduled upload is created.
 
-The current contents cover five selected weeks, but ordinary Git history accumulates. Deleting an older week's current files **does not erase old public commits**; this repository cannot promise a permanently rolling fixed-size window. If such a strict requirement returns, choose a new history-free public vehicle before the next release rather than rewriting history or pretending previously published content is withdrawn.
+The current contents cover seven selected weeks, but ordinary Git history accumulates. Deleting an older week's current files **does not erase old public commits**; this repository cannot promise a permanently rolling fixed-size window. If such a strict requirement returns, choose a new history-free public vehicle before the next release rather than rewriting history or pretending previously published content is withdrawn.
 
-`LIVE` machine evidence needs same-task target-device response plus task/epoch, calibration, layout, and stop-feedback binding. W16 closes supplemental evidence for one DRAW while retaining the raw Native-reader `UNKNOWN`; W17 records two operator-accepted fixed-slot DRAWs while overall gates remain blocked; W18 records digital two-scene completion separately from a single physical P1 transfer. This repository is a progress display, not a complete product installer, motion authorization, or physical Referee acceptance.
+`LIVE` machine evidence needs same-task target-device response plus task/epoch, calibration, layout, and stop-feedback binding. W16 closes supplemental evidence for one DRAW while retaining the raw Native-reader `UNKNOWN`; W17 records two operator-accepted fixed-slot DRAWs while overall gates remain blocked; W18 records digital two-scene completion separately from one P1 transfer; W19 records ordered digital/acoustic and bounded physical card work while keeping complete two-scene long play open. This repository is a progress display, not a complete product installer, motion authorization, or physical Referee acceptance.
